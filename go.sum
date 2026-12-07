@@ -1,8 +1,8 @@
-github.com/woozymasta/bcn v0.1.5 h1:MLhhmEY5Fsju4Ty7Y8x3KqRpGLmoy8yOXTTYuuQ05oM=
-github.com/woozymasta/bcn v0.1.5/go.mod h1:cxN8xsxZ2JiJLoduPifkXAcsTzRF28lP1/mChSxttnI=
-github.com/woozymasta/lzo v0.2.0 h1:orHEnGtWxCcFIw0ZGJuA70lUO9KSo+nTtiWO7eS4jyE=
-github.com/woozymasta/lzo v0.2.0/go.mod h1:atslvdCReG3PCslm/INvW6VmGp+GnHABHYG4ANDasvg=
-github.com/woozymasta/lzss v0.1.6 h1:s+kbMv06YDRzuWOhj0+Wwx6WFuXPDiIMZ0eK1LUwftU=
-github.com/woozymasta/lzss v0.1.6/go.mod h1:3P9MZicG+a7UJ+4m4x+QWFgnvKI9Vgd7oobmu5DOFsw=
-github.com/woozymasta/paa v0.2.2 h1:yBdoOX7GYUDqZfmrfqblKriRYfANMTfPckxkV9bYhzg=
-github.com/woozymasta/paa v0.2.2/go.mod h1:00dIaz3eBMOmvmcYw8nHaaytJJ1bk1vMNsuXp6bQ0FE=
+github.com/woozymasta/bcn v0.8.0 h1:twKuqtgE82dQPTRoGFlmCCm0oiAplO545fM/hhSfoMM=
+github.com/woozymasta/bcn v0.8.0/go.mod h1:J95JFHQgJFcvzX8r2w4j4FBMRgQd9fvOPrP7P7q5yik=
+github.com/woozymasta/lzo v0.3.4 h1:3x1pD8TU+Kuk38f+Wd0V4hD0IuALLE8RKvEAs1dM2L0=
+github.com/woozymasta/lzo v0.3.4/go.mod h1:SLWGrMI4eoOLzP+h81MQaCmuYyuwtxFVtedFw6crOY4=
+github.com/woozymasta/lzss v0.3.1 h1:g41Xtejz/XVKi7lVsB0plLoXLjQZidQDZpB69YZwfwU=
+github.com/woozymasta/lzss v0.3.1/go.mod h1:+Y2qv2tzElN3GxlKC7dsx9Rnn+iqNqmFuIJlQHtChk0=
+github.com/woozymasta/paa v0.7.0 h1:fSNAO0h/gtpnY8hODgO0laLBK5xP+6FMGTtUdTsfZu0=
+github.com/woozymasta/paa v0.7.0/go.mod h1:iZLmKPJnXt7KGBRTg4U/oel0LSR9O9jZZdAuBZXRm7g=
