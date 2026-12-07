@@ -14,12 +14,18 @@ and this project adheres to [Semantic Versioning][].
 ### Removed
 -->
 
-## [0.1.2][] - YYYY-MM-DD
+## [0.1.2][] - 2026-12-07
 
 ### Deprecated
 
 * Mark this module as deprecated.
   Its functionality moved to `github.com/woozymasta/paa/texheaders`.
+
+### Changed
+
+* go 1.22 and paa v0.7.0
+
+[0.1.2]: https://github.com/WoozyMasta/texheaders/compare/v0.1.1...v0.1.2
 
 ## [0.1.1][] - 2026-02-18
 
