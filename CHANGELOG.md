@@ -1,9 +1,25 @@
+<!-- markdownlint-disable MD024 -->
 # Changelog
 
 All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog][],
 and this project adheres to [Semantic Versioning][].
+
+<!--
+## Unreleased
+
+### Added
+### Changed
+### Removed
+-->
+
+## [0.1.2][] - YYYY-MM-DD
+
+### Deprecated
+
+* Mark this module as deprecated.
+  Its functionality moved to `github.com/woozymasta/paa/texheaders`.
 
 ## [0.1.1][] - 2026-02-18
 

@@ -1,5 +1,11 @@
 # texheaders
 
+> [!IMPORTANT]
+> This project is **deprecated** and **no longer maintained**.
+> Its functionality has moved to the `texheaders` package in
+> [PAA](https://github.com/WoozyMasta/paa).
+> Please use `github.com/woozymasta/paa/texheaders` instead.
+
 `texheaders` is a Go package for reading and writing
 DayZ/Arma `texHeaders.bin` files.
 
@@ -11,7 +17,7 @@ It supports two main flows:
 ## Install
 
 ```bash
-go get github.com/woozymasta/texheaders
+go get github.com/woozymasta/paa/texheaders
 ```
 
 ## Usage
